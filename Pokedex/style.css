@@ -1,0 +1,37 @@
+body {
+  text-align: center;
+}
+
+.pokecard {
+  color: black;
+  background-color: rgb(200, 192, 192);
+  width: 10rem;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  padding: 0.5rem;
+}
+
+.pokecard img{
+  padding: 0px;
+}
+
+.pokecard p {
+  margin: 0px;
+}
+
+.pokecard h3 {
+  color:blue;
+  margin: 0 0 0.5rem 0;
+}
+
+#pokedex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+h1 {
+  color: rgb(160, 156, 156)
+}

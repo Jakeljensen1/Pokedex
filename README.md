@@ -1,0 +1,1 @@
+This mini project is a fun run at creating a Pokedex application using skills learned using React. During app development I was able to work on skills including writing JSX and using .js React components/props.
